@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nepal South Asia International Travels and Tours Pvt Ltd</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <img src="logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
+                <span>Nepal South Asia International Travels and Tours Pvt Ltd</span>
+            </div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo">
+            <img src="nav_logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="nepali.html">Nepali Services</a></li>
+            <li><a href="foreign.html">Foreign (DMC)</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="nav-contact" href="contact.html">
+            <i class="fab fa-whatsapp"></i> Contact Us
+        </a>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <a class="back-btn" href="index.html">
+        <i class="fas fa-arrow-left"></i> Back
+    </a>
+
+    <section class="section" style="padding-top: 140px;">
+        <div class="section-header">
+            <p class="section-subtitle">Contact Us</p>
+            <h2 class="section-title">We’re Here to Help</h2>
+            <p class="section-desc">Send us your inquiry and we’ll respond quickly on WhatsApp.</p>
+        </div>
+
+        <div class="services-grid" style="grid-template-columns: 1fr 1fr; max-width: 1100px;">
+            <div class="service-card" style="cursor: default;">
+                <div class="service-card-content" style="padding-top: 30px;">
+                    <div class="service-card-icon" style="margin-top: 0; background: var(--gradient-primary);">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Office Location</h3>
+                    <p>Thamel Marg, Kathmandu 44600</p>
+                    <p><strong>Mobile:</strong> +977 9813014395, 9841206220</p>
+                    <p><strong>Landline:</strong> +977 014517715</p>
+                    <p><strong>Email:</strong> info@nsaitravels.com</p>
+                </div>
+            </div>
+
+            <div class="service-card" style="cursor: default;">
+                <div class="service-card-content">
+                    <div class="service-card-icon" style="margin-top: 0;">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Send a Message</h3>
+                    <form id="contactForm" onsubmit="submitContactForm(event)">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" name="fullName" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" name="phone" required placeholder="+977 98XXXXXXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <select name="subject" required>
+                                <option value="">Select</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                                <option value="Visa Services">Visa Services</option>
+                                <option value="Flight Booking">Flight Booking</option>
+                                <option value="Tour Packages">Tour Packages</option>
+                                <option value="DMC Services">DMC Services</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea name="message" rows="4" placeholder="How can we help you?" required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <i class="fab fa-whatsapp"></i> Contact via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <h3>Request Submitted!</h3>
+        <p>Redirecting you to WhatsApp...</p>
+        <button class="success-close-btn" onclick="closeSuccessMessage()">OK</button>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Nepal South Asia International Travels and Tours Pvt Ltd</h3>
+                <p>Trusted travel solutions with fast response and personalized support.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Thamel Marg, Kathmandu 44600</p>
+                <p><i class="fas fa-phone"></i> +977 9813014395, 9841206220</p>
+                <p><i class="fas fa-phone"></i> Landline: +977 014517715</p>
+                <p><i class="fas fa-envelope"></i> info@nsaitravels.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nepal South Asia International Travels and Tours Pvt Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/9779813014395" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

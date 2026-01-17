@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMC Services | Nepal South Asia International Travels and Tours Pvt Ltd</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <img src="logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
+                <span>Nepal South Asia International Travels and Tours Pvt Ltd</span>
+            </div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo">
+            <img src="nav_logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="foreign.html">Foreign (DMC)</a></li>
+            <li><a href="dmc.html">DMC Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="nav-contact" href="contact.html">
+            <i class="fab fa-whatsapp"></i> Contact Us
+        </a>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <a class="back-btn" href="foreign.html">
+        <i class="fas fa-arrow-left"></i> Back
+    </a>
+
+    <section class="section" style="padding-top: 140px;">
+        <div class="section-header">
+            <p class="section-subtitle">DMC Services</p>
+            <h2 class="section-title">Your Nepal DMC Partner</h2>
+            <p class="section-desc">End-to-end destination management solutions for international travel professionals.</p>
+        </div>
+
+        <div class="dmc-services">
+            <div class="dmc-card">
+                <div class="dmc-card-image" style="background-image: url('https://images.unsplash.com/photo-1486911278844-a81c5267e227?ixlib=rb-4.0.3');">
+                    <span class="dmc-card-badge">Most Popular</span>
+                </div>
+                <div class="dmc-card-content">
+                    <h3>Trekking & Mountaineering</h3>
+                    <p>Everest Base Camp, Annapurna Circuit, and bespoke expeditions with expert guides and full logistics.</p>
+                    <div class="dmc-card-features">
+                        <span class="dmc-feature-tag">Licensed Guides</span>
+                        <span class="dmc-feature-tag">Porter Service</span>
+                        <span class="dmc-feature-tag">Permits</span>
+                        <span class="dmc-feature-tag">Equipment</span>
+                    </div>
+                    <button class="dmc-card-btn" onclick="openDMCModal('Trekking & Mountaineering')">Inquire Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <div class="dmc-card">
+                <div class="dmc-card-image" style="background-image: url('https://images.unsplash.com/photo-1609766856923-7e0a0c06584d?ixlib=rb-4.0.3');">
+                    <span class="dmc-card-badge">Cultural</span>
+                </div>
+                <div class="dmc-card-content">
+                    <h3>Cultural & Heritage Tours</h3>
+                    <p>UNESCO World Heritage sites, city tours, and authentic cultural programs.</p>
+                    <div class="dmc-card-features">
+                        <span class="dmc-feature-tag">Heritage Sites</span>
+                        <span class="dmc-feature-tag">Expert Guides</span>
+                        <span class="dmc-feature-tag">Local Experience</span>
+                    </div>
+                    <button class="dmc-card-btn" onclick="openDMCModal('Cultural & Heritage Tours')">Inquire Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <div class="dmc-card">
+                <div class="dmc-card-image" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3');">
+                    <span class="dmc-card-badge">Adventure</span>
+                </div>
+                <div class="dmc-card-content">
+                    <h3>Adventure Activities</h3>
+                    <p>Paragliding, white water rafting, bungee jumping, jungle safaris, and more.</p>
+                    <div class="dmc-card-features">
+                        <span class="dmc-feature-tag">Paragliding</span>
+                        <span class="dmc-feature-tag">Rafting</span>
+                        <span class="dmc-feature-tag">Bungee</span>
+                        <span class="dmc-feature-tag">Safari</span>
+                    </div>
+                    <button class="dmc-card-btn" onclick="openDMCModal('Adventure Activities')">Inquire Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <div class="dmc-card">
+                <div class="dmc-card-image" style="background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3');">
+                    <span class="dmc-card-badge">MICE</span>
+                </div>
+                <div class="dmc-card-content">
+                    <h3>MICE & Corporate Events</h3>
+                    <p>Conference venues, incentive tours, and corporate retreats with full event management.</p>
+                    <div class="dmc-card-features">
+                        <span class="dmc-feature-tag">Conferences</span>
+                        <span class="dmc-feature-tag">Team Building</span>
+                        <span class="dmc-feature-tag">Incentives</span>
+                    </div>
+                    <button class="dmc-card-btn" onclick="openDMCModal('MICE & Corporate Events')">Inquire Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <div class="dmc-card">
+                <div class="dmc-card-image" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3');">
+                    <span class="dmc-card-badge">Luxury</span>
+                </div>
+                <div class="dmc-card-content">
+                    <h3>Luxury Travel Services</h3>
+                    <p>Premium hotels, helicopter tours, private transfers, and bespoke luxury experiences.</p>
+                    <div class="dmc-card-features">
+                        <span class="dmc-feature-tag">5-Star Hotels</span>
+                        <span class="dmc-feature-tag">Heli Tours</span>
+                        <span class="dmc-feature-tag">Private Transfers</span>
+                    </div>
+                    <button class="dmc-card-btn" onclick="openDMCModal('Luxury Travel Services')">Inquire Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <div class="dmc-card">
+                <div class="dmc-card-image" style="background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3');">
+                    <span class="dmc-card-badge">Wellness</span>
+                </div>
+                <div class="dmc-card-content">
+                    <h3>Yoga & Wellness Retreats</h3>
+                    <p>Yoga retreats, meditation programs, Ayurveda treatments, and spiritual journeys.</p>
+                    <div class="dmc-card-features">
+                        <span class="dmc-feature-tag">Yoga</span>
+                        <span class="dmc-feature-tag">Meditation</span>
+                        <span class="dmc-feature-tag">Ayurveda</span>
+                    </div>
+                    <button class="dmc-card-btn" onclick="openDMCModal('Yoga & Wellness Retreats')">Inquire Now <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DMC Inquiry Modal -->
+    <div class="modal-overlay" id="dmcModal">
+        <div class="modal">
+            <div class="modal-header">
+                <button class="modal-close" onclick="closeModal('dmcModal')"><i class="fas fa-times"></i></button>
+                <h2 id="dmcModalTitle">DMC Inquiry</h2>
+                <p>Tell us about your requirements</p>
+            </div>
+            <div class="modal-body">
+                <form id="dmcForm" onsubmit="submitDMCForm(event)">
+                    <input type="hidden" id="dmcService" name="dmcService">
+                    
+                    <div class="form-group">
+                        <label>Company/Agency Name</label>
+                        <input type="text" name="companyName" required placeholder="Your company name">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Contact Person</label>
+                        <input type="text" name="contactPerson" required placeholder="Your name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" name="phone" required placeholder="+1 XXX XXX XXXX">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Expected Group Size</label>
+                            <select name="groupSize" required>
+                                <option value="">Select</option>
+                                <option value="1-5">1-5 Pax</option>
+                                <option value="6-10">6-10 Pax</option>
+                                <option value="11-20">11-20 Pax</option>
+                                <option value="21-50">21-50 Pax</option>
+                                <option value="50+">50+ Pax</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Travel Dates</label>
+                            <input type="text" name="travelDates" placeholder="e.g., March 2026">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Requirements/Message</label>
+                        <textarea name="requirements" rows="4" placeholder="Describe your requirements in detail..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fab fa-whatsapp"></i> Submit Inquiry via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <h3>Request Submitted!</h3>
+        <p>Redirecting you to WhatsApp...</p>
+        <button class="success-close-btn" onclick="closeSuccessMessage()">OK</button>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Nepal South Asia International Travels and Tours Pvt Ltd</h3>
+                <p>Complete DMC services in Nepal for travel agents and tour operators worldwide.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Thamel Marg, Kathmandu 44600</p>
+                <p><i class="fas fa-phone"></i> +977 9813014395, 9841206220</p>
+                <p><i class="fas fa-phone"></i> Landline: +977 014517715</p>
+                <p><i class="fas fa-envelope"></i> info@nsaitravels.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nepal South Asia International Travels and Tours Pvt Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/9779813014395" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

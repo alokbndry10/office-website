@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visa Services | Nepal South Asia International Travels and Tours Pvt Ltd</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <img src="logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
+                <span>Nepal South Asia International Travels and Tours Pvt Ltd</span>
+            </div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo">
+            <img src="nav_logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="nepali.html">Nepali Services</a></li>
+            <li><a href="visa.html">Visa</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="tours.html">Tours</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="nav-contact" href="contact.html">
+            <i class="fab fa-whatsapp"></i> Contact Us
+        </a>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <a class="back-btn" href="nepali.html">
+        <i class="fas fa-arrow-left"></i> Back
+    </a>
+
+    <section class="section" style="padding-top: 140px; background: #f8f9fa;">
+        <div class="section-header">
+            <p class="section-subtitle">Visa Services</p>
+            <h2 class="section-title">Choose Your Destination</h2>
+            <p class="section-desc">Professional visa processing with clear documentation and competitive pricing.</p>
+        </div>
+
+        <div class="visa-countries">
+            <div class="visa-card">
+                <div class="visa-card-header">
+                    <img src="https://flagcdn.com/w160/th.png" alt="Thailand" class="visa-card-flag">
+                    <h3>Thailand</h3>
+                    <span class="visa-type">Tourist Visa</span>
+                </div>
+                <div class="visa-card-body">
+                    <div class="visa-price">
+                        <span class="price">NPR 8,500</span>
+                        <p class="price-note">Processing time: 5-7 working days</p>
+                    </div>
+                    <ul class="visa-features">
+                        <li><i class="fas fa-check-circle"></i> Valid passport (6 months+)</li>
+                        <li><i class="fas fa-check-circle"></i> 2 passport size photos</li>
+                        <li><i class="fas fa-check-circle"></i> Bank statement (3 months)</li>
+                        <li><i class="fas fa-check-circle"></i> Hotel booking confirmation</li>
+                        <li><i class="fas fa-check-circle"></i> Return flight ticket</li>
+                    </ul>
+                    <button class="visa-apply-btn" onclick="openVisaModal('Thailand', 'NPR 8,500')">Apply Now</button>
+                </div>
+            </div>
+
+            <div class="visa-card">
+                <div class="visa-card-header">
+                    <img src="https://flagcdn.com/w160/id.png" alt="Indonesia" class="visa-card-flag">
+                    <h3>Indonesia</h3>
+                    <span class="visa-type">Tourist Visa</span>
+                </div>
+                <div class="visa-card-body">
+                    <div class="visa-price">
+                        <span class="price">NPR 12,000</span>
+                        <p class="price-note">Processing time: 7-10 working days</p>
+                    </div>
+                    <ul class="visa-features">
+                        <li><i class="fas fa-check-circle"></i> Valid passport (6 months+)</li>
+                        <li><i class="fas fa-check-circle"></i> 2 passport size photos</li>
+                        <li><i class="fas fa-check-circle"></i> Bank statement (3 months)</li>
+                        <li><i class="fas fa-check-circle"></i> Invitation letter (if applicable)</li>
+                        <li><i class="fas fa-check-circle"></i> Travel itinerary</li>
+                    </ul>
+                    <button class="visa-apply-btn" onclick="openVisaModal('Indonesia', 'NPR 12,000')">Apply Now</button>
+                </div>
+            </div>
+
+            <div class="visa-card">
+                <div class="visa-card-header">
+                    <img src="https://flagcdn.com/w160/my.png" alt="Malaysia" class="visa-card-flag">
+                    <h3>Malaysia</h3>
+                    <span class="visa-type">Tourist Visa</span>
+                </div>
+                <div class="visa-card-body">
+                    <div class="visa-price">
+                        <span class="price">NPR 7,500</span>
+                        <p class="price-note">Processing time: 5-7 working days</p>
+                    </div>
+                    <ul class="visa-features">
+                        <li><i class="fas fa-check-circle"></i> Valid passport (6 months+)</li>
+                        <li><i class="fas fa-check-circle"></i> 2 passport size photos</li>
+                        <li><i class="fas fa-check-circle"></i> Bank statement (3 months)</li>
+                        <li><i class="fas fa-check-circle"></i> Employment letter</li>
+                        <li><i class="fas fa-check-circle"></i> Hotel booking confirmation</li>
+                    </ul>
+                    <button class="visa-apply-btn" onclick="openVisaModal('Malaysia', 'NPR 7,500')">Apply Now</button>
+                </div>
+            </div>
+
+            <div class="visa-card">
+                <div class="visa-card-header">
+                    <img src="https://flagcdn.com/w160/mm.png" alt="Myanmar" class="visa-card-flag">
+                    <h3>Myanmar</h3>
+                    <span class="visa-type">Tourist Visa</span>
+                </div>
+                <div class="visa-card-body">
+                    <div class="visa-price">
+                        <span class="price">NPR 6,000</span>
+                        <p class="price-note">Processing time: 3-5 working days</p>
+                    </div>
+                    <ul class="visa-features">
+                        <li><i class="fas fa-check-circle"></i> Valid passport (6 months+)</li>
+                        <li><i class="fas fa-check-circle"></i> 2 passport size photos</li>
+                        <li><i class="fas fa-check-circle"></i> Visa application form</li>
+                        <li><i class="fas fa-check-circle"></i> Travel itinerary</li>
+                        <li><i class="fas fa-check-circle"></i> Return flight ticket</li>
+                    </ul>
+                    <button class="visa-apply-btn" onclick="openVisaModal('Myanmar', 'NPR 6,000')">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visa Application Modal -->
+    <div class="modal-overlay" id="visaModal">
+        <div class="modal">
+            <div class="modal-header">
+                <button class="modal-close" onclick="closeModal('visaModal')"><i class="fas fa-times"></i></button>
+                <h2 id="visaModalTitle">Visa Application</h2>
+                <p id="visaModalSubtitle">Fill in your details below</p>
+            </div>
+            <div class="modal-body">
+                <form id="visaForm" onsubmit="submitVisaForm(event)">
+                    <input type="hidden" id="visaCountry" name="visaCountry">
+                    <input type="hidden" id="visaPrice" name="visaPrice">
+                    
+                    <div class="form-group">
+                        <label>Full Name (as per passport)</label>
+                        <input type="text" name="fullName" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" name="phone" required placeholder="+977 98XXXXXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label>Number of Travelers</label>
+                            <select name="pax" required>
+                                <option value="">Select</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 Persons</option>
+                                <option value="3">3 Persons</option>
+                                <option value="4">4 Persons</option>
+                                <option value="5+">5+ Persons</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Travel Date</label>
+                            <input type="date" name="travelDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Visa Type</label>
+                            <select name="visaType" required>
+                                <option value="">Select</option>
+                                <option value="Tourist">Tourist Visa</option>
+                                <option value="Business">Business Visa</option>
+                                <option value="Transit">Transit Visa</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Additional Notes (optional)</label>
+                        <textarea name="notes" rows="3" placeholder="Any specific requirements?"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fab fa-whatsapp"></i> Submit & Contact via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <h3>Request Submitted!</h3>
+        <p>Redirecting you to WhatsApp...</p>
+        <button class="success-close-btn" onclick="closeSuccessMessage()">OK</button>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Nepal South Asia International Travels and Tours Pvt Ltd</h3>
+                <p>Fast and reliable visa processing with clear documentation guidance.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Thamel Marg, Kathmandu 44600</p>
+                <p><i class="fas fa-phone"></i> +977 9813014395, 9841206220</p>
+                <p><i class="fas fa-phone"></i> Landline: +977 014517715</p>
+                <p><i class="fas fa-envelope"></i> info@nsaitravels.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nepal South Asia International Travels and Tours Pvt Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/9779813014395" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

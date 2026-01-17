@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Packages | Nepal South Asia International Travels and Tours Pvt Ltd</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <img src="logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
+                <span>Nepal South Asia International Travels and Tours Pvt Ltd</span>
+            </div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo">
+            <img src="nav_logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="nepali.html">Nepali Services</a></li>
+            <li><a href="tours.html">Tours</a></li>
+            <li><a href="visa.html">Visa</a></li>
+            <li><a href="tickets.html">Tickets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a class="nav-contact" href="contact.html">
+            <i class="fab fa-whatsapp"></i> Contact Us
+        </a>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <a class="back-btn" href="nepali.html">
+        <i class="fas fa-arrow-left"></i> Back
+    </a>
+
+    <section class="section" style="padding-top: 140px; background: #f8f9fa;">
+        <div class="section-header">
+            <p class="section-subtitle">Tour Packages</p>
+            <h2 class="section-title">Popular Destinations</h2>
+            <p class="section-desc">Explore our curated tour packages with the best value and support.</p>
+        </div>
+
+        <div class="tour-packages">
+            <div class="tour-card">
+                <div class="tour-card-image" style="background-image: url('https://images.unsplash.com/photo-1528181304800-259b08848526?ixlib=rb-4.0.3');">
+                    <span class="tour-duration"><i class="fas fa-clock"></i> 5 Days / 4 Nights</span>
+                    <span class="tour-price-badge">NPR 45,000</span>
+                </div>
+                <div class="tour-card-content">
+                    <h3>Bangkok & Pattaya Tour</h3>
+                    <p>Experience the vibrant culture and stunning beaches of Thailand.</p>
+                    <div class="tour-highlights">
+                        <span class="tour-highlight"><i class="fas fa-hotel"></i> 4-Star Hotels</span>
+                        <span class="tour-highlight"><i class="fas fa-utensils"></i> Breakfast</span>
+                        <span class="tour-highlight"><i class="fas fa-bus"></i> Transfers</span>
+                    </div>
+                    <button class="tour-book-btn" onclick="openTourModal('Bangkok & Pattaya Tour', 'NPR 45,000', '5 Days / 4 Nights')">Book This Tour</button>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <div class="tour-card-image" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?ixlib=rb-4.0.3');">
+                    <span class="tour-duration"><i class="fas fa-clock"></i> 6 Days / 5 Nights</span>
+                    <span class="tour-price-badge">NPR 65,000</span>
+                </div>
+                <div class="tour-card-content">
+                    <h3>Bali Paradise Tour</h3>
+                    <p>Discover the magical island of Bali with temples and beaches.</p>
+                    <div class="tour-highlights">
+                        <span class="tour-highlight"><i class="fas fa-hotel"></i> Beach Resort</span>
+                        <span class="tour-highlight"><i class="fas fa-utensils"></i> All Meals</span>
+                        <span class="tour-highlight"><i class="fas fa-camera"></i> Sightseeing</span>
+                    </div>
+                    <button class="tour-book-btn" onclick="openTourModal('Bali Paradise Tour', 'NPR 65,000', '6 Days / 5 Nights')">Book This Tour</button>
+                </div>
+            </div>
+
+            <div class="tour-card">
+                <div class="tour-card-image" style="background-image: url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?ixlib=rb-4.0.3');">
+                    <span class="tour-duration"><i class="fas fa-clock"></i> 4 Days / 3 Nights</span>
+                    <span class="tour-price-badge">NPR 38,000</span>
+                </div>
+                <div class="tour-card-content">
+                    <h3>Malaysia Explorer</h3>
+                    <p>Explore Kuala Lumpur and Genting Highlands.</p>
+                    <div class="tour-highlights">
+                        <span class="tour-highlight"><i class="fas fa-hotel"></i> 4-Star Hotels</span>
+                        <span class="tour-highlight"><i class="fas fa-utensils"></i> Breakfast</span>
+                        <span class="tour-highlight"><i class="fas fa-ticket-alt"></i> Theme Park</span>
+                    </div>
+                    <button class="tour-book-btn" onclick="openTourModal('Malaysia Explorer', 'NPR 38,000', '4 Days / 3 Nights')">Book This Tour</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Booking Modal -->
+    <div class="modal-overlay" id="tourModal">
+        <div class="modal">
+            <div class="modal-header">
+                <button class="modal-close" onclick="closeModal('tourModal')"><i class="fas fa-times"></i></button>
+                <h2 id="tourModalTitle">Tour Booking</h2>
+                <p id="tourModalSubtitle">Book your dream vacation</p>
+            </div>
+            <div class="modal-body">
+                <form id="tourForm" onsubmit="submitTourForm(event)">
+                    <input type="hidden" id="tourName" name="tourName">
+                    <input type="hidden" id="tourPrice" name="tourPrice">
+                    <input type="hidden" id="tourDuration" name="tourDuration">
+                    
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" name="fullName" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" name="phone" required placeholder="+977 98XXXXXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label>Number of Travelers</label>
+                            <select name="pax" required>
+                                <option value="">Select</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 Persons</option>
+                                <option value="3">3 Persons</option>
+                                <option value="4">4 Persons</option>
+                                <option value="5+">5+ Persons</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Preferred Travel Date</label>
+                        <input type="date" name="travelDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Special Requests (optional)</label>
+                        <textarea name="requests" rows="3" placeholder="Any special requirements?"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fab fa-whatsapp"></i> Submit & Contact via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <h3>Request Submitted!</h3>
+        <p>Redirecting you to WhatsApp...</p>
+        <button class="success-close-btn" onclick="closeSuccessMessage()">OK</button>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Nepal South Asia International Travels and Tours Pvt Ltd</h3>
+                <p>Curated international tour packages with trusted partners and support.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Thamel Marg, Kathmandu 44600</p>
+                <p><i class="fas fa-phone"></i> +977 9813014395, 9841206220</p>
+                <p><i class="fas fa-phone"></i> Landline: +977 014517715</p>
+                <p><i class="fas fa-envelope"></i> info@nsaitravels.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nepal South Asia International Travels and Tours Pvt Ltd. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/9779813014395" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>
