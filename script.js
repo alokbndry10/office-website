@@ -10,6 +10,23 @@ window.addEventListener('load', () => {
     }, 1200);
 });
 
+// Inject scroll progress + back to top
+document.addEventListener('DOMContentLoaded', () => {
+    if (!document.querySelector('.scroll-progress')) {
+        const progress = document.createElement('div');
+        progress.className = 'scroll-progress';
+        document.body.appendChild(progress);
+    }
+
+    if (!document.querySelector('.back-to-top')) {
+        const btn = document.createElement('button');
+        btn.className = 'back-to-top';
+        btn.setAttribute('aria-label', 'Back to top');
+        btn.innerHTML = '<i class="fas fa-arrow-up"></i>';
+        document.body.appendChild(btn);
+    }
+});
+
 // Video Slider (Home page only)
 let currentSlide = 0;
 const slides = document.querySelectorAll('.video-slide');
@@ -29,6 +46,44 @@ window.addEventListener('scroll', () => {
         navbar.classList.add('scrolled');
     } else {
         navbar.classList.remove('scrolled');
+    }
+});
+
+// Scroll Progress + Back to Top + Parallax
+let progressBar = document.querySelector('.scroll-progress');
+let backToTop = document.querySelector('.back-to-top');
+
+const handleScrollUi = () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+
+    if (progressBar) {
+        progressBar.style.setProperty('--scroll-progress', `${progress}%`);
+    }
+
+    if (backToTop) {
+        backToTop.classList.toggle('show', scrollTop > 500);
+    }
+
+    document.querySelectorAll('[data-parallax]')
+        .forEach(el => {
+            const speed = parseFloat(el.getAttribute('data-parallax')) || 0.15;
+            const offset = scrollTop * speed;
+            el.style.transform = `translate3d(0, ${offset}px, 0)`;
+        });
+};
+
+window.addEventListener('scroll', handleScrollUi, { passive: true });
+window.addEventListener('load', handleScrollUi);
+document.addEventListener('DOMContentLoaded', () => {
+    progressBar = document.querySelector('.scroll-progress');
+    backToTop = document.querySelector('.back-to-top');
+
+    if (backToTop) {
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
     }
 });
 
@@ -259,6 +314,59 @@ function closeSuccessMessage() {
     const success = document.getElementById('successMessage');
     if (success) success.classList.remove('show');
 }
+
+// Reveal Animations
+const revealSelectors = [
+    '.section-header',
+    '.service-card',
+    '.visa-card',
+    '.dmc-card',
+    '.tour-card',
+    '.ticket-card',
+    '.doc-card',
+    '.footer-grid',
+    '.hero-content',
+    '.landing-content'
+];
+
+const autoReveal = () => {
+    document.querySelectorAll('.hero-banner').forEach(banner => {
+        if (!banner.hasAttribute('data-parallax')) {
+            banner.setAttribute('data-parallax', '0.12');
+        }
+    });
+
+    const elements = document.querySelectorAll(revealSelectors.join(','));
+    elements.forEach((el, idx) => {
+        el.classList.add('reveal');
+        el.style.transitionDelay = `${Math.min(idx * 0.08, 0.6)}s`;
+    });
+
+    const revealElements = document.querySelectorAll('.reveal');
+    if (revealElements.length === 0) return;
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+
+    revealElements.forEach(el => observer.observe(el));
+};
+
+window.addEventListener('load', autoReveal);
+
+// Active Nav Link Highlight
+const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+document.querySelectorAll('.nav-links a').forEach(link => {
+    const href = link.getAttribute('href');
+    if (href === currentPath) {
+        link.classList.add('active');
+    }
+});
 
 // Export to global
 window.toggleMobileMenu = toggleMobileMenu;
