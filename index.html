@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nepal South Asia International Travels and Tours Pvt Ltd</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="new-styles.css">
+    <script src="new-script.js" defer></script>
 </head>
 <body>
     <!-- Preloader -->
@@ -27,7 +27,7 @@
             <img src="nav_logo.png" alt="Nepal South Asia International Travels and Tours Pvt Ltd">
         </a>
         <ul class="nav-links" id="navLinks">
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html" class="active">Home</a></li>
             <li><a href="nepali.html">Nepali Services</a></li>
             <li><a href="foreign.html">Foreign (DMC)</a></li>
             <li><a href="visa.html">Visa</a></li>
@@ -43,48 +43,271 @@
         </button>
     </nav>
 
-    <!-- Landing Section -->
-    <section class="landing-section" id="landingSection">
-        <div class="video-slider">
-            <div class="video-slide active">
-                <video autoplay muted loop playsinline>
-                    <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-the-mountains-in-the-fog-4432-large.mp4" type="video/mp4">
-                </video>
-            </div>
-            <div class="video-slide">
-                <video autoplay muted loop playsinline>
-                    <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-landscape-of-snowy-mountains-3184-large.mp4" type="video/mp4">
-                </video>
-            </div>
-            <div class="video-slide">
-                <video autoplay muted loop playsinline>
-                    <source src="https://assets.mixkit.co/videos/preview/mixkit-going-down-a-river-surrounded-by-a-forest-41767-large.mp4" type="video/mp4">
-                </video>
-            </div>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-the-mountains-in-the-fog-4432-large.mp4" type="video/mp4">
+            </video>
         </div>
-        <div class="video-overlay"></div>
         
-        <div class="landing-content">
-            <h1 class="company-logo">Nepal South Asia International Travels and Tours Pvt Ltd</h1>
-            <p class="company-tagline">Your Gateway to Extraordinary Adventures</p>
+        <div class="hero-content">
+            <h1 class="hero-title">Your Gateway to Extraordinary Adventures</h1>
+            <p class="hero-subtitle">Premium travel services for Nepali citizens and international visitors</p>
             
-            <div class="visitor-selection">
-                <a class="visitor-btn btn-nepali" href="nepali.html">
-                    <i class="fas fa-user"></i> नेपाली (Nepali)
+            <div class="hero-actions">
+                <a href="nepali.html" class="hero-btn">
+                    <i class="fas fa-user"></i> For Nepali Citizens
                 </a>
-                <a class="visitor-btn btn-foreign" href="foreign.html">
-                    <i class="fas fa-globe"></i> Foreign Visitor
+                <a href="foreign.html" class="hero-btn secondary">
+                    <i class="fas fa-globe"></i> For Foreign Visitors
                 </a>
             </div>
         </div>
 
-        <div class="scroll-indicator">
-            <i class="fas fa-chevron-down"></i>
+        <div class="scroll-indicator" onclick="scrollToSection('services')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+            <span>Explore Our Services</span>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="section-header">
+            <p class="section-subtitle">Our Services</p>
+            <h2 class="section-title">Complete Travel Solutions</h2>
+            <p class="section-desc">From visa processing to luxury tours, we provide comprehensive travel services tailored to your needs</p>
+        </div>
+
+        <div class="card-grid">
+            <!-- Visa Services Card -->
+            <div class="card visa">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1569154941061-e231b4725ef1?ixlib=rb-4.0.3');">
+                    <span class="card-badge">Popular</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-icon" style="background: var(--gradient-emerald);">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Visa Services</h3>
+                    <p>Quick and hassle-free visa processing for Thailand, Indonesia, Malaysia, Myanmar and more destinations worldwide.</p>
+                    <div class="card-features">
+                        <span class="feature-tag">Multiple Countries</span>
+                        <span class="feature-tag">Fast Processing</span>
+                        <span class="feature-tag">Expert Guidance</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="visa.html" class="card-btn primary">Explore Services <i class="fas fa-arrow-right"></i></a>
+                        <button class="card-btn secondary" onclick="openModal('visaModal')">Get Quote</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Flight Tickets Card -->
+            <div class="card travel">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-4.0.3');">
+                    <span class="card-badge">Best Deals</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-icon" style="background: var(--gradient-accent);">
+                        <i class="fas fa-plane-departure"></i>
+                    </div>
+                    <h3>Flight Tickets</h3>
+                    <p>Best deals on domestic and international flights with professional support and competitive pricing.</p>
+                    <div class="card-features">
+                        <span class="feature-tag">Domestic Flights</span>
+                        <span class="feature-tag">International Flights</span>
+                        <span class="feature-tag">Best Prices</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="tickets.html" class="card-btn primary">Book Now <i class="fas fa-arrow-right"></i></a>
+                        <button class="card-btn secondary" onclick="openModal('ticketModal')">Get Assistance</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tour Packages Card -->
+            <div class="card adventure">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1526772662000-3f88f10405ff?ixlib=rb-4.0.3');">
+                    <span class="card-badge">Adventure</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-icon" style="background: var(--gradient-sky);">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>Tour Packages</h3>
+                    <p>Exciting holiday packages to popular destinations worldwide with customized itineraries.</p>
+                    <div class="card-features">
+                        <span class="feature-tag">Custom Packages</span>
+                        <span class="feature-tag">Group Tours</span>
+                        <span class="feature-tag">Luxury Options</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="tours.html" class="card-btn primary">View Packages <i class="fas fa-arrow-right"></i></a>
+                        <button class="card-btn secondary" onclick="openModal('tourModal')">Plan Your Trip</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DMC Services Card -->
+            <div class="card luxury">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1585938389612-a552a28c6914?ixlib=rb-4.0.3');">
+                    <span class="card-badge">Premium</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-icon" style="background: var(--gradient-violet);">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>DMC Services</h3>
+                    <p>Comprehensive destination management services for international tour operators and travel agents.</p>
+                    <div class="card-features">
+                        <span class="feature-tag">Trekking & Tours</span>
+                        <span class="feature-tag">Corporate Events</span>
+                        <span class="feature-tag">Luxury Services</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="foreign.html" class="card-btn primary">Learn More <i class="fas fa-arrow-right"></i></a>
+                        <button class="card-btn secondary" onclick="openModal('dmcModal')">Partner With Us</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Document Services Card -->
+            <div class="card visa">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3');">
+                    <span class="card-badge">Essential</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-icon" style="background: var(--gradient-emerald);">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Document Services</h3>
+                    <p>PAN card, travel insurance, forex, and other essential document services for hassle-free travel.</p>
+                    <div class="card-features">
+                        <span class="feature-tag">PAN Card</span>
+                        <span class="feature-tag">Travel Insurance</span>
+                        <span class="feature-tag">Forex Services</span>
+                    </div>
+                    <div class="card-actions">
+                        <a href="documents.html" class="card-btn primary">Learn More <i class="fas fa-arrow-right"></i></a>
+                        <button class="card-btn secondary" onclick="openModal('documentModal')">Get Help</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Services Card -->
+            <div class="card travel">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3');">
+                    <span class="card-badge">Custom</span>
+                </div>
+                <div class="card-content">
+                    <div class="card-icon" style="background: var(--gradient-accent);">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>Custom Services</h3>
+                    <p>Personalized travel solutions tailored to your specific requirements and preferences.</p>
+                    <div class="card-features">
+                        <span class="feature-tag">Personalized</span>
+                        <span class="feature-tag">Flexible</span>
+                        <span class="feature-tag">Expert Support</span>
+                    </div>
+                    <div class="card-actions">
+                        <button class="card-btn primary" onclick="openModal('contactModal')">Contact Us <i class="fas fa-arrow-right"></i></button>
+                        <button class="card-btn secondary" onclick="openModal('customModal')">Request Quote</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section" style="background: linear-gradient(180deg, var(--primary-50), var(--primary-100));">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Why Choose Us</p>
+                <h2 class="section-title">Your Trusted Travel Partner</h2>
+                <p class="section-desc">With years of experience and a commitment to excellence, we ensure your travel experience is seamless and memorable</p>
+            </div>
+
+            <div class="card-grid">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="card-icon" style="background: var(--gradient-emerald);">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Trusted & Reliable</h3>
+                        <p>Years of experience in the travel industry with thousands of satisfied customers worldwide.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <div class="card-icon" style="background: var(--gradient-sky);">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3>24/7 Support</h3>
+                        <p>Round-the-clock customer support to assist you with any travel-related queries or issues.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <div class="card-icon" style="background: var(--gradient-violet);">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Global Network</h3>
+                        <p>Extensive network of partners and suppliers across the globe for the best deals and services.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <div class="card-icon" style="background: var(--gradient-accent);">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Premium Quality</h3>
+                        <p>High-quality services and partnerships with premium providers for exceptional experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Get In Touch</p>
+                <h2 class="section-title">Ready to Start Your Journey?</h2>
+                <p class="section-desc">Contact us today to discuss your travel needs and let us create unforgettable experiences for you</p>
+            </div>
+
+            <div class="card-grid">
+                <div class="card" style="grid-column: 1 / -1; text-align: center;">
+                    <div class="card-content">
+                        <div class="card-icon" style="background: var(--gradient-primary); margin: 0 auto;">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Quick Contact</h3>
+                        <p>Reach out to us via WhatsApp for immediate assistance and personalized travel advice.</p>
+                        <div style="margin-top: var(--space-6);">
+                            <a href="https://wa.me/9779813014395" class="btn btn-primary" style="margin-right: var(--space-4);">
+                                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                            </a>
+                            <button class="btn btn-secondary" onclick="openModal('contactModal')">
+                                <i class="fas fa-envelope"></i> Send Email
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="footer" id="contact">
+    <footer class="footer">
         <div class="footer-grid">
             <div class="footer-brand">
                 <h3>Nepal South Asia International Travels and Tours Pvt Ltd</h3>
@@ -138,5 +361,125 @@
     <a href="https://wa.me/9779813014395" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Modals -->
+    <!-- Visa Modal -->
+    <div class="modal-overlay" id="visaModal">
+        <div class="modal">
+            <div class="modal-header">
+                <button class="modal-close" onclick="closeModal('visaModal')"><i class="fas fa-times"></i></button>
+                <h2 class="modal-title">Visa Services Inquiry</h2>
+                <p class="modal-subtitle">Get expert assistance for your visa needs</p>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="submitVisaForm(event)">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="fullName" class="form-input" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-input" required placeholder="+977 98XXXXXXXX">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label">Destination Country</label>
+                            <select name="country" class="form-select" required>
+                                <option value="">Select Country</option>
+                                <option value="Thailand">Thailand</option>
+                                <option value="Indonesia">Indonesia</option>
+                                <option value="Malaysia">Malaysia</option>
+                                <option value="Myanmar">Myanmar</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Number of Passengers</label>
+                            <input type="number" name="pax" class="form-input" min="1" required placeholder="1">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Travel Date</label>
+                        <input type="date" name="travelDate" class="form-input" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Additional Notes</label>
+                        <textarea name="notes" class="form-textarea" placeholder="Any specific requirements or questions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fab fa-whatsapp"></i> Get Visa Assistance via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div class="modal-overlay" id="contactModal">
+        <div class="modal">
+            <div class="modal-header">
+                <button class="modal-close" onclick="closeModal('contactModal')"><i class="fas fa-times"></i></button>
+                <h2 class="modal-title">Contact Us</h2>
+                <p class="modal-subtitle">We're here to help with all your travel needs</p>
+            </div>
+            <div class="modal-body">
+                <form onsubmit="submitContactForm(event)">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="fullName" class="form-input" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-input" required placeholder="+977 98XXXXXXXX">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Subject</label>
+                        <select name="subject" class="form-select" required>
+                            <option value="">Select Subject</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="Visa Services">Visa Services</option>
+                            <option value="Flight Booking">Flight Booking</option>
+                            <option value="Tour Packages">Tour Packages</option>
+                            <option value="DMC Services">DMC Services</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea name="message" class="form-textarea" rows="5" placeholder="How can we help you?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fab fa-whatsapp"></i> Contact via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+        <div class="success-icon">
+            <i class="fas fa-check"></i>
+        </div>
+        <h3 class="success-title">Request Submitted!</h3>
+        <p class="success-desc">Redirecting you to WhatsApp...</p>
+        <button class="success-close-btn" onclick="closeSuccessMessage()">OK</button>
+    </div>
 </body>
-</html>
